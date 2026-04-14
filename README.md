@@ -2,8 +2,6 @@
 
 Time series modeling and risk analysis of the S&P 500 index (^GSPC) — volatility clustering, GARCH models, Value-at-Risk.
 
-**Context:** Group project for *Big Data & AI in Operations Management*, MBDS Term 1 (Prof. Bissan Ghaddar, IE University).
-
 ## Notebooks
 
 - `notebooks/sp500_analysis.ipynb` — main analysis: returns, stationarity, SARIMAX, diagnostics
